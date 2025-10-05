@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand colors */
+  --color-primary: #13a4ec;
+  --color-primary-hover: #0b8cdb;
+
+  /* Neutrals */
+  --color-textPrimary: #111827;
+  --color-textSecondary: #6b7280;
+  --color-background: #f9fafb;
+  --color-card-background: #ffffff;
+  --color-borderColor: #e5e7eb;
+
+  /* Typography */
+  --font-family-primary: "Space Grotesk", "Noto Sans", sans-serif;
+
+  /* Shadows */
+  --box-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+    0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --box-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1),
+    0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+@layer utilities {
+  /* full combination ─ one class does everything */
+  .fv-icon {
+    font-variation-settings: "FILL" 1, "wght" 300, "GRAD" 0, "opsz" 48;
+  }
+
+  /* individual axes ─ compose as needed */
+  .fv-fill-0  { font-variation-settings: "FILL" 0; }
+  .fv-fill-1  { font-variation-settings: "FILL" 1; }
+
+  .fv-wght-100 { font-variation-settings: "wght" 100; }
+  .fv-wght-300 { font-variation-settings: "wght" 300; }
+  .fv-wght-700 { font-variation-settings: "wght" 700; }
+
+  .fv-grad-0  { font-variation-settings: "GRAD" 0; }
+  .fv-grad-200{ font-variation-settings: "GRAD" 200; }
+
+  .fv-opsz-16 { font-variation-settings: "opsz" 16; }
+  .fv-opsz-48 { font-variation-settings: "opsz" 48; }
+}
+
+* {
+  scrollbar-width: thin;
+}
